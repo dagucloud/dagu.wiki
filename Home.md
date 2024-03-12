@@ -1,1 +1,1 @@
-Welcome to the dagu wiki!
+Welcome to the dagu wiki! This wiki can be edit by any Dagu user.
